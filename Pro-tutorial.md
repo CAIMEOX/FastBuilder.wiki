@@ -9,17 +9,13 @@
    -   iOS 11.0-12.4
    -   iOS 9.x及更高
  - 四、安装FastBuilder Pro及需要的运行环境
-   -   安卓傻瓜式安装
-   -   安卓 Android
+   -   Android/macOS/Linux/Unix/iOS(11.0-12.4)
    -   Windows
-   -   macOS
-   -   Linux/Unix
-   -   iOS 11.0-12.4
  - 五、启动并开始使用FastBuilder Pro
-   -   安卓 Android
+   -   Android
    -   Windows
    -   macOS
-   -   iOS 11.0-12.4
+   -   iOS(11.0-12.4)
  - 六、特别注意
  - 七、常见错误
  - 八、使用教程
@@ -35,13 +31,31 @@
    +   本工具及其他类似工具不能实现（且不可能实现）**租赁服存档导入**，原因在于我的世界并未提供相关接口，非程序问题。FastBuilder Pro可以用于读取并在基岩版游戏中导入二进制建筑文件(.nbt)及蓝图建筑文件(.schematic)等文件的操作。  
    +   本工具基于Minecraft自带的WebSocket交互API接口进行开发，**不属于非法修改游戏程序的第三方软件(外挂)**，所有的接口均来自Mojang官方且得到维护支持，有关内容可参考[首页](/README.md)。
 
-我们的大量已购用户反馈，FastBuilder Pro及其安卓软件版本在**华为设备**上运行存在问题，因此如果您使用**华为设备且没有其他系统的设备**，请谨慎购买。
+(**重要**)设备兼容性：
+   +   iOS/iPad OS用户需注意：
+       *   在最新版本（1.14.0-更高）的中国版**无法执行**<code>/wsserver</code> <code>/connect</code>命令，导致用户不能正常使用FastBuilder及其他类似工具。
+       *   国际版及旧版的中国版仍然可以正常使用，请谨慎购买。
+       *   需要注意的是，这不是也不会是FastBuilder的问题，无法使用的根本原因在于**中国版将如上命令禁用**，并非FastBuilder不兼容。
+   +   华为用户需注意：
+       *   我们的大量已购用户反馈，FastBuilder Pro及其安卓软件版本在**华为设备**上**运行**存在问题。
+       *   但是华为**可以正常使用**FastBuilder Pro；即同一局域网下，在其他设备(如Windows)运行，华为设备连接。
+       *   因此如果您使用**华为设备且没有其他系统的设备**，请谨慎购买，尽管我们有少量用户反馈华为可用，但是大部分用户反馈是不可用的。
+       *   这不是也不会是FastBuilder的问题，无法使用的根本原因在于华为终端的WebSocket框架无效(Invalid WebSocket Frame)。
 
-iOS/iPad OS用户需注意，在最新版本（1.14.0-更高）的中国版**无法执行**<code>/wsserver</code> <code>/connect</code>命令，导致用户不能正常使用FastBuilder，但国际版及旧版的中国版仍然可以正常使用，请谨慎购买。需要注意的是，这不是也不会是FastBuilder的问题，无法使用的根本原因在于中国版将如上命令禁用，并非FastBuilder不兼容。
+(**重要**)著作权相关：
+   +   请勿选择购买盗版，我们的官方联系方式在主页给出，如因购买盗版而带来的任何损失(包括但不限于丢失数据等)我们拒绝承担责任。
+   +   **尽管程序设计成了全英文提示语，但不代表我们不是中国人**，相当一部分盗版传播者认为我们是外国人从而随意更改盗用并声称是他们的作品，我们为早期的程序设计不当及保护不到位感到抱歉，但是这不应该成为大规模盗版的理由。
+   +   本作品使用的API由Mojang的工作人员提供，就目前为止是全球第一个使用此API来制作并加以宣传的速建工具，并且我们也是国内第一个掌握此API的开发者，为了保证新社区的活跃性，我们选择了将一部分作品开源，如果您也希望进行MCWS工具的开发，可以参考我们第一个开源项目[EventLogger](https://github.com/mcpews/EventLogger)。
+   +   我们无法阻止您选择更为廉价甚至可以免费获取的盗版，但是希望各位用户明白，我们中国缺少名扬世界的独立项目正是因为国人在吃国人的人血馒头；
+   +   请勿使用FastBuilder Pro来导入**未经授权的著作**，每一个建筑作者都靠自己的体力及脑力劳动在社区生存，如果您使用其他人的建筑作品并加以盈利，会对整个游戏环境带来破坏。同时，如果建筑的著作权人追究责任，你应当且必须履行，并且我们不应为此承担任何责任。
+   +   如果您觉得价格过于昂贵，可以向我们发起申请来免费获取资格，邮箱：me@torrekie.dev
+       *   内容需要包含：申请人QQ、申请人学术水平、申请用途、申请感言，不限格式。
+   +   网易《我的世界》中国版开发者及Minecraft Partners可以向我们申请免费的商业授权，开放面向开发者的免费商业授权之目的在于：活跃社区及提高创作效率
+       *   内容需要包含：
+           *   网易《我的世界》开发者：申请主体(团队/个人)、开发者名称、开发者平台邮箱、能够证明为账号主体的材料、代表作品(建筑)、申请用途、申请感言、申请人数(团队开发者需提供人数及各自的QQ联系方式，个人开发者无需声明人数)
+           *   Minecraft Partners：申请主体(团队/个人)、开发者名称、能够证明为市场资源合作伙伴的材料、代表作品(建筑)、申请用途、申请感言、申请人数(团队开发者需提供人数及各自的QQ联系方式，个人开发者无需声明人数)
 
-请勿选择购买盗版，我们的官方联系方式在主页给出，如因购买盗版而带来的任何损失(包括但不限于丢失数据等)我们拒绝承担责任。
-
-开发不易，请支持正版。
+开发维护不易，请支持正版。
 
 ## 二、基本概念/知识介绍
 
@@ -72,7 +86,8 @@ FastBuilder与其他类似工具的共同点在于，存在“客户端”与“
 ### iOS 11.0-12.4
 
 1. 设备需unc0ver越狱，未越狱可以使用[爱思助手](https://www.i4.cn)等工具进行越狱，您也可以通过搜索引擎[搜索unc0ver在线安装](https://www.baidu.com/s?ie=utf-8&f=8&rsv_bp=1&ch=&tn=baiduerr&bar=&wd=unc0ver%E5%9C%A8%E7%BA%BF%E5%AE%89%E8%A3%85)
-2. 如寻求免越狱方法，请跟随**iOS 10.x及更高**
+2. 在Cydia中搜索并安装：wget、Node、MTerminal
+3. 如寻求免越狱方法，请跟随**iOS 10.x及更高**
 
 ### iOS 10.x及更高
 
@@ -83,85 +98,17 @@ FastBuilder与其他类似工具的共同点在于，存在“客户端”与“
 
 当你完成购买流程到FastBuilder Pro群后,
 
-### 安卓傻瓜式安装
+1. 登录[用户中心](https://fastbuilder.me)，确保账号可用。
+2. 满足本教程上一条的前置条件。
+### Android/macOS/Linux/Unix/iOS(11.0-12.4)
 
-从FastBuilder Pro群文件中下载SubF.zip后并保证安卓安装的前置条件已经满足后，复制如下命令到Termux并执行
-
-`apt update -y && apt upgrade -y && cd ~/ && apt install wget -y && wget https://raw.githubusercontent.com/CAIMEOX/FastBuilder/master/installer/FBInstallAndroid && chmod +x FBInstallAndroid && ./FBInstallAndroid`
-
-如首次执行发生错误，请确保已经满足前置条件，并重试一次，成功后请勿重新执行。
-
-执行完成后，执行<code>cd ~/ && ./fbpro</code>来启动FastBuilder Pro，如出现-F字样则代表启动成功，不需要再查看下方的安卓安装步骤。
-
-如未成功安装，请跟随下方安卓步骤完成安装。
-
-### iOS 11.0-12.4 傻瓜式安装
-
-1. 打开Cydia，添加托莱奇源`https://apt.torrekie.com`
-2. 在托莱奇源中找到“FastBuilder Pro”
-3. 点击安装，等待完成后按下“回到 Cydia”
-4. 安装来自bingner源的MTerminal（如已安装可忽略此步）
-
-执行完成后，打开Terminal，执行`fbpro`来启动FastBuilder Pro，如出现-F字样则代表启动成功，不需要再查看下方的iOS安装步骤。
-
-如未成功安装，请跟随下方iOS步骤完成安装。
-
-### 安卓 Android
-
-1. 从群文件下载FastBuilder Pro的zip文件（当前版本号：SubF(-F)）
-3. 打开Termux
-4. 执行 <code>apt update -y && apt upgrade -y</code>
-   - 如出现“dpkg was interrupted”字样：
-     执行 `dpkg --configure -a`，中途出现所有询问选项输入y
-5. 执行 <code>apt install nodejs -y</code>
-6. 执行 <code>node -v</code> 查看node版本号,如果报错则安装失败,重新进行第4, 第5步,如果输出了版本号则进行下一步
-7. 执行 <code>mkdir ~/pro</code>，这一步执行正常的情况下不会返回任何信息，如出现“File exists”字样可以也可以继续执行下一步
-8. 执行 <code>cd ~/pro</code>，这一步执行正常的情况下不会返回任何信息，如出现“no such file or directory”字样，请从第6步重新开始
-9. 找到 FastBuilderPro文件路径(如果你是从QQ下载,那么文件保存在/sdcard/tencent/QQfile_recv/或/storage/emulated/0/tencent/QQfile_recv/文件夹中)
-10. 执行 <code>mv 文件路径 ~/pro</code>（文件路径，例如/storage/emulated/0/tencent/QQfile_recv/SubF.zip），这一步执行正常的情况下不会返回任何信息，如出现“Permission denied”字样，请从设置打开Termux的存储权限后重新执行本步；如出现“no such file or directory”字样，请确保第1步执行正常后重新执行本步
-11. 执行 <code>unzip 文件名</code>（文件名如SubF或SubF.zip），如出现“cannot find or open”字样，请重新执行上一步
+1. Android打开Termux，macOS/Linux/Unix打开Terminal，iOS打开MTerminal(如果有倾向于使用其他终端也是可以的，本教程以MTerminal为例)
+2. 执行`wget fbpro.ws/installer.sh&&sh installer.sh`
+3. 按照提示完成安装。
 
 ### Windows
 
-1. 从群文件下载FastBuilder Pro的zip文件，解压到你需要的目录
-1. 进入[**Node.js官网**](https://nodejs.org)下载Node.js安装包并安装
-
-### macOS
-
-1. 从群文件下载FastBuilder Pro的zip文件，解压到你需要的目录
-2. 进入[**Node.js官网**](https://nodejs.org)下载Node.js安装包并安装
-
-### Linux/Unix
-
-1. 根据系统不同，安装方法不同，此处不再阐述
-
-### iOS 11.0-12.4
-
-1. 打开Cydia-软件源，单击右上角“编辑”-左上角“添加”
-2. 逐一添加如下软件源：
-   -   cydia.angelxwind.net
-   -   tigisoftware.com/cydia
-   -   apt.thebigboss.org/repofiles/cydia （通常自带，如列表中无，则需添加）
-   -   apt.bingner.com （通常自带，如列表中无，则需添加）
-3. 搜索Apple File Conduit "2"并将来自Bigboss的搜索结果设置队列
-4. 搜索Appsync Unified并将来自Karen's Repo的搜索结果设置队列
-5. 搜索MTerminal并将来自bingner的搜索结果设置队列
-6. 搜索Filza File Manager 64-bit并将来自TIGI Software的搜索结果设置队列
-7. 搜索Node并将来自bingner的搜索结果设置队列
-8. 搜索nano并将来自bingner的搜索结果设置队列
-8. 点击“已安装”，随后点击右上角“队列”
-9. 点击右上角“确认”，开始安装
-10. 安装完毕后，点击“重新启动 Springboard”，进行注销操作
-    -   也有可能显示“回到 Cydia”，如显示，按下即可
-    -   如控制台信息异常，请检查网络及设备情况，并从第三步开始
-11. 从群文件下载FastBuilder Pro的zip文件，选择“用其他应用打开”，使用Filza打开
-12. 将文件在Filza中解压（单击压缩包自动解压）
-13. 回到主屏幕，打开Terminal
-14. 执行`nano fbpro`，此时进入编辑页面
-15. 输入`cd ~/Documents/SubF && node SubF`
-16. 按住屏幕中间，出现“Ctrl Lock”后单击键盘x
-17. 单击键盘y，换行
-18. 执行`chmod +x fbpro`
+1. 从用户中心下载安装器并安装。
 
 ## 五、启动并开始使用FastBuilder Pro
 确保前置环境配置好且没有问题后
@@ -169,26 +116,23 @@ FastBuilder与其他类似工具的共同点在于，存在“客户端”与“
 ### 安卓 Android
 
 1. 打开Termux
-2. 执行 <code>cd ~/pro && node SubF</code>，此时显示“-F”大字即为执行成功，如报错请确保前置环境配置正常
+2. 执行 `~/fbpro`，此时显示“F”大字即为执行成功，如报错请确保前置环境配置正常
 3. 按照显示的地址在游戏中输入<code>/connect 地址</code>，如FastBuilder Pro运行在你需要运行游戏的设备，则可以简化为<code>/connect localhost:16384</code>
 
 ### Windows
 
-1. 按下<code>win+r</code>，在弹出的窗口输入<code>cmd</code>，进入cmd程序
-2. 执行 <code>cd /d 你解压后的路径</code>
-3. 执行 <code>node SubF</code>，此时显示“-F”大字即为执行成功，如报错请确保前置环境配置正常
-4. 按照显示的地址在游戏中输入<code>/connect 地址</code>，如FastBuilder Pro运行在你需要运行游戏的设备，则可以简化为<code>/connect localhost:16384</code>
+1. 打开桌面上的“FastBuilder Pro”，此时显示“F”大字即为执行成功，如报错请确保前置环境配置正常
+2. 按照显示的地址在游戏中输入<code>/connect 地址</code>，如FastBuilder Pro运行在你需要运行游戏的设备，则可以简化为<code>/connect localhost:16384</code>
 
 ### macOS
 
-1. 按下<code>control+space(空格)</code>，输入“Terminal”或“终端”，按下return
-2. 执行 <code>cd 你解压后的路径 && node SubF</code>，此时显示“-F”大字即为执行成功，如报错请确保前置环境配置正常
-3. 按照显示的地址在游戏中输入<code>/connect 地址</code>，如FastBuilder Pro运行在你需要运行游戏的设备，则可以简化为<code>/connect localhost:16384</code>
+1. 打开桌面上的“FastBuilder Pro”，或者按下`control+space(空格)`打开“聚焦搜索”（可能因设备或系统版本不同，快捷键有异），输入“Terminal”或“终端”，按下`return`执行 `~/fbpro`，此时显示“F”大字即为执行成功，如报错请确保前置环境配置正常
+2. 按照显示的地址在游戏中输入<code>/connect 地址</code>，如FastBuilder Pro运行在你需要运行游戏的设备，则可以简化为<code>/connect localhost:16384</code>
 
 ### iOS 11.0-12.4
 
 1. 打开Terminal
-2. 执行 `./fbpro`
+2. 执行 `~/fbpro`
 3. 按照显示的地址在游戏中输入<code>/connect 地址</code>，如FastBuilder Pro运行在你需要运行游戏的设备，则可以简化为<code>/connect localhost:16384</code>
 
 ## 六、特别注意
