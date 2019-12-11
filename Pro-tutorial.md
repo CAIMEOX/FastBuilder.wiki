@@ -1,26 +1,34 @@
 # 专业版购买前须知及安装使用教程
 
 目录：
- - 一、购买前须知
- - 二、基本概念/知识介绍
- - 三、前置条件（重要）
-   -   安卓 Android
-   -   Windows/Linux/macOS/Unix
-   -   iOS 11.0-12.4
-   -   iOS 9.x及更高
- - 四、安装FastBuilder Pro及需要的运行环境
-   -   Android/macOS/Linux/Unix/iOS(11.0-12.4)
-   -   Windows
- - 五、启动并开始使用FastBuilder Pro
-   -   Android
-   -   Windows
-   -   macOS
-   -   iOS(11.0-12.4)
- - 六、特别注意
- - 七、常见错误
- - 八、使用教程
- - 九、卸载
- - 十、更新
+ - 一、[购买前须知](#一购买前须知注意)
+ - 二、[基本概念/知识介绍](#二基本概念知识介绍)
+ - 三、[前置条件](#三前置条件)
+   -   [安卓 Android](#安卓-android)
+   -   [Windows/Linux/macOS/Unix](#windowslinuxmacosunix)
+   -   [iOS 11.0-12.4](#ios-110-124)
+   -   [iOS 9.x及更高](#ios-9x及更高)
+ - 四、[安装FastBuilder Pro及需要的运行环境](#四安装fastbuilder-pro及需要的运行环境)
+   -   [Android/macOS/Linux/Unix/iOS(11.0-12.4)](#androidmacoslinuxunixios110-124)
+   -   [Windows](#windows)
+ - 五、[启动并开始使用FastBuilder Pro](#五启动并开始使用fastbuilder-pro)
+   -   [Android](#android)
+   -   [Windows](#windows-1)
+   -   [macOS](#macos)
+   -   [iOS(11.0-12.4)](#ios-110-124-1)
+ - 六、[特别注意](#六特别注意)
+ - 七、[常见错误](#七常见错误)
+   -   [游戏中连接，显示无法连接到服务器？](#游戏中连接显示无法连接到服务器)
+   -   [游戏中连接，显示连接已关闭？](#游戏中连接显示连接已关闭)
+   -   [游戏中连接成功，但没有任何反应？](#游戏中连接成功但没有任何反应)
+   -   [游戏中连接成功，但试图读取较大的文件时显示连接已关闭？](#游戏中连接成功但试图读取较大的文件时显示连接已关闭)
+   -   [游戏中连接成功，但读取并搭建文件的过程中显示连接已关闭？](#游戏中连接成功但读取并搭建文件的过程中显示连接已关闭)
+ - 八、[使用教程](#八使用教程)
+   -   [建筑生成](#建筑生成)
+        1. [nbt命令](#1-nbt命令)
+        2. [schematic命令](#2-schematic命令)
+   -   [像素画](#像素画)
+ - 九、[卸载](#九卸载fastbuilder-pro)
 
 ## 一、购买前须知/注意
 
@@ -72,7 +80,7 @@ FastBuilder与其他类似工具的共同点在于，存在“客户端”与“
 
 请确保您具备以上能力，避免因后续的各种麻烦而给我们带来不必要的服务时长。
 
-## 三、前置条件（重要）
+## 三、前置条件
 
 ### 安卓 Android
 
@@ -89,7 +97,7 @@ FastBuilder与其他类似工具的共同点在于，存在“客户端”与“
 2. 在Cydia中搜索并安装：wget、Node、MTerminal
 3. 如寻求免越狱方法，请跟随**iOS 10.x及更高**
 
-### iOS 10.x及更高
+### iOS 9.x及更高
 
 1. 如需安装FastBuilder Pro，请移步免费版安装教程；如需在电脑运行通用版本，请跟随Windows/Linux/macOS/Unix教程
 2. iOS 9及之前的系统版本不支持
@@ -136,11 +144,6 @@ FastBuilder与其他类似工具的共同点在于，存在“客户端”与“
 3. 按照显示的地址在游戏中输入<code>/connect 地址</code>，如FastBuilder Pro运行在你需要运行游戏的设备，则可以简化为<code>/connect localhost:16384</code>
 
 ## 六、特别注意
-
-### 安卓 Android
-
-1. QQ下载文件通常位于/storage/emulated/0/tencent/QQfile_recv/，例如用户下载了文件“1.nbt”，那么该文件位于/storage/emulated/0/tencent/QQfile_recv/1.nbt
-2. 手机后台未开启的情况下，FastBuilder无法后台运行
 
 ### iOS 11.0-12.4
 
@@ -201,13 +204,13 @@ FastBuilder Pro总是发生崩溃？来回重启非常麻烦？
 ### 建筑生成
 大部分购买FastBuilder Pro的用户需要这些功能，建筑生成器带有nbt/schematic 生成器，允许用户从nbt和schematic文件中读取建筑到存档
 
-1. nbt命令
+#### 1. nbt命令
 
 路径是nbt文件的路径
 
 `nbt -z 文件路径`
 
-2. schematic命令
+#### 2. schematic命令
 
 路径是schematic文件的路径
 
@@ -224,7 +227,7 @@ FastBuilder Pro总是发生崩溃？来回重启非常麻烦？
 
 ### 安卓
 
-执行`rm -rf ~/pro`
+执行`rm -rf ~/fbpro ~/fastbuilderpro`
 
 ### Windows/macOS/Linux/Unix
 
@@ -241,30 +244,3 @@ FastBuilder Pro总是发生崩溃？来回重启非常麻烦？
 ### iOS 傻瓜式安装
 
 前往Cydia并卸载FastBuilder即可
-
-## 十、更新
-
-### 安卓
-
-1. 下载群文件最新版本的压缩包
-2. 执行`rm -rf ~/pro && wget https://raw.githubusercontent.com/CAIMEOX/FastBuilder/master/installer/FBInstallAndroid && chmod +x FBInstallAndroid && ./FBInstallAndroid`
-3. 此方法等同傻瓜式安装
-
-### Windows/macOS/Linux/Unix
-
-1. 下载群文件最新版本的压缩包
-2. 删除原有解压路径，并解压新的压缩包
-
-### iOS 软件版
-
-1. 打开TestFlight
-2. 更新FastBuilder Pro(如有更新提示)
-
-### iOS
-
-1. 下载群文件最新版本的压缩包
-2. 导入Filza并解压
-
-### iOS 傻瓜式安装
-
-1. 前往Cydia进行更新
