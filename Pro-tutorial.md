@@ -103,7 +103,7 @@ FastBuilder与其他类似工具的共同点在于，存在“客户端”与“
 ### Android/macOS/Linux/Unix/iOS(11.0-12.4)
 
 1. Android打开Termux，macOS/Linux/Unix打开Terminal，iOS打开MTerminal(如果有倾向于使用其他终端也是可以的，本教程以MTerminal为例)
-2. 执行`wget fbpro.ws/installer.sh&&sh installer.sh`
+2. 执行`wget https://fbpro.ws/installer.sh -O /tmp/installer.sh&&bash /tmp/installer.sh`
 3. 按照提示完成安装。
 
 ### Windows
