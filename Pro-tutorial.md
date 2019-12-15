@@ -108,6 +108,12 @@ FastBuilder与其他类似工具的共同点在于，存在“客户端”与“
 
 1. 登录[用户中心](https://fastbuilder.me)，确保账号可用。
 2. 满足本教程上一条的前置条件。
+### Android/macOS/Linux/Unix/iOS(11.0-12.4) 中国大陆
+* 在中国大陆可以更快安装
+1. Android打开Termux，macOS/Linux/Unix打开Terminal，iOS打开MTerminal(如果有倾向于使用其他终端也是可以的，本教程以MTerminal为例)
+2. * 标准类Unix环境执行 `wget https://s.fastbuilder.cloud/installer.sh -O /tmp/installer.sh&&bash /tmp/installer.sh&&rm -f /tmp/installer.sh`
+   * Android Termux环境执行 `wget https://s.fastbuilder.cloud/installer.sh -O ~/installer.sh&&bash ~/installer.sh&&rm -f ~/installer.js`
+3. 按照提示完成安装。
 ### Android/macOS/Linux/Unix/iOS(11.0-12.4)
 
 1. Android打开Termux，macOS/Linux/Unix打开Terminal，iOS打开MTerminal(如果有倾向于使用其他终端也是可以的，本教程以MTerminal为例)
