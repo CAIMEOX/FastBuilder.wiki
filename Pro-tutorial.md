@@ -3,33 +3,13 @@
 目录：
  - 一、[购买前须知](#一购买前须知注意)
  - 二、[基本概念/知识介绍](#二基本概念知识介绍)
- - 三、[前置条件](#三前置条件)
-   -   [安卓 Android](#安卓-android)
-   -   [Windows/Linux/macOS/Unix](#windowslinuxmacosunix)
-   -   [iOS 11.0-12.4](#ios-110-124)
-   -   [iOS 9.x及更高](#ios-9x及更高)
- - 四、[安装FastBuilder Pro及需要的运行环境](#四安装fastbuilder-pro及需要的运行环境)
-   -   [Android/macOs/Linux/Unix/iOS(11.0-12.4) 中国大陆](#androidmacoslinuxunixios110-124-%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86)
-   -   [Android/macOS/Linux/Unix/iOS(11.0-12.4)](#androidmacoslinuxunixios110-124)
-   -   [Windows](#windows)
- - 五、[启动并开始使用FastBuilder Pro](#五启动并开始使用fastbuilder-pro)
-   -   [Android](#android)
-   -   [Windows](#windows-1)
-   -   [macOS](#macos)
-   -   [iOS(11.0-12.4)](#ios-110-124-1)
- - 六、[特别注意](#六特别注意)
- - 七、[常见错误](#七常见错误)
+ - 三、[特别注意](#六特别注意)
+ - 四、[常见错误](#七常见错误)
    -   [游戏中连接，显示无法连接到服务器？](#游戏中连接显示无法连接到服务器)
    -   [游戏中连接，显示连接已关闭？](#游戏中连接显示连接已关闭)
    -   [游戏中连接成功，但没有任何反应？](#游戏中连接成功但没有任何反应)
    -   [游戏中连接成功，但试图读取较大的文件时显示连接已关闭？](#游戏中连接成功但试图读取较大的文件时显示连接已关闭)
    -   [游戏中连接成功，但读取并搭建文件的过程中显示连接已关闭？](#游戏中连接成功但读取并搭建文件的过程中显示连接已关闭)
- - 八、[使用教程](#八使用教程)
-   -   [建筑生成](#建筑生成)
-        1. [nbt命令](#1-nbt命令)
-        2. [schematic命令](#2-schematic命令)
-   -   [像素画](#像素画)
- - 九、[卸载](#九卸载fastbuilder-pro)
 
 ## 一、购买前须知/注意
 
@@ -85,77 +65,7 @@ FastBuilder与其他类似工具的共同点在于，存在“客户端”与“
 
 请确保您具备以上能力，避免因后续的各种麻烦而给我们带来不必要的服务时长。
 
-## 三、前置条件
-
-### 安卓 Android
-
-1. 从[**Termux官网提供的下载渠道**](https://f-droid.org/packages/com.termux/)下载软件Termux，当前版本：[0.84](https://f-droid.org/repo/com.termux_84.apk)
-2. **打开设置，给予Termux存储空间权限**
-
-### Windows/Linux/macOS/Unix
-
-1. 电脑需具备正常的网卡，以及连接到与需使用设备相同的局域网
-
-### iOS 11.0-12.4
-
-1. 设备需unc0ver越狱，未越狱可以使用[爱思助手](https://www.i4.cn)等工具进行越狱，您也可以通过搜索引擎[搜索unc0ver在线安装](https://www.baidu.com/s?ie=utf-8&f=8&rsv_bp=1&ch=&tn=baiduerr&bar=&wd=unc0ver%E5%9C%A8%E7%BA%BF%E5%AE%89%E8%A3%85)
-2. 在Cydia中搜索并安装：wget、Node、MTerminal
-3. 如寻求免越狱方法，请跟随**iOS 10.x及更高**
-
-### iOS 9.x及更高
-
-1. 如需安装FastBuilder Pro，请移步免费版安装教程；如需在电脑运行通用版本，请跟随Windows/Linux/macOS/Unix教程
-2. iOS 9及之前的系统版本不支持
-
-## 四、安装FastBuilder Pro及需要的运行环境
-
-当你完成购买流程到FastBuilder Pro群后,
-
-1. 登录[用户中心](https://fastbuilder.me)，确保账号可用。
-2. 满足本教程上一条的前置条件。
-### Android/macOS/Linux/Unix/iOS(11.0-12.4) 中国大陆
-* 在中国大陆可以更快安装
-1. Android打开Termux，macOS/Linux/Unix打开Terminal，iOS打开MTerminal(如果有倾向于使用其他终端也是可以的，本教程以MTerminal为例)
-2. * 标准类Unix环境执行 `wget https://s.fastbuilder.cloud/installer.sh -O /tmp/installer.sh&&bash /tmp/installer.sh&&rm -f /tmp/installer.sh`
-   * Android Termux环境执行 `wget https://s.fastbuilder.cloud/installer.sh -O ~/installer.sh&&bash ~/installer.sh&&rm -f ~/installer.js`
-3. 按照提示完成安装。
-### Android/macOS/Linux/Unix/iOS(11.0-12.4)
-
-1. Android打开Termux，macOS/Linux/Unix打开Terminal，iOS打开MTerminal(如果有倾向于使用其他终端也是可以的，本教程以MTerminal为例)
-2. * 标准类Unix环境执行 `wget https://fbpro.ws/installer.sh -O /tmp/installer.sh&&bash /tmp/installer.sh&&rm -f /tmp/installer.sh`
-   * Android Termux环境执行 `wget https://fbpro.ws/installer.sh -O ~/installer.sh&&bash ~/installer.sh&&rm -f ~/installer.js`
-3. 按照提示完成安装。
-
-### Windows
-
-1. 从用户中心下载安装器并安装。
-
-## 五、启动并开始使用FastBuilder Pro
-确保前置环境配置好且没有问题后
-
-### 安卓 Android
-
-1. 打开Termux
-2. 执行 `~/fbpro`，此时显示“F”大字即为执行成功，如报错请确保前置环境配置正常
-3. 按照显示的地址在游戏中输入<code>/connect 地址</code>，如FastBuilder Pro运行在你需要运行游戏的设备，则可以简化为<code>/connect localhost:16384</code>
-
-### Windows
-
-1. 打开桌面上的“FastBuilder Pro”，此时显示“F”大字即为执行成功，如报错请确保前置环境配置正常
-2. 按照显示的地址在游戏中输入<code>/connect 地址</code>，如FastBuilder Pro运行在你需要运行游戏的设备，则可以简化为<code>/connect localhost:16384</code>
-
-### macOS
-
-1. 打开桌面上的“FastBuilder Pro”，或者按下`control+space(空格)`打开“聚焦搜索”（可能因设备或系统版本不同，快捷键有异），输入“Terminal”或“终端”，按下`return`执行 `~/fbpro`，此时显示“F”大字即为执行成功，如报错请确保前置环境配置正常
-2. 按照显示的地址在游戏中输入<code>/connect 地址</code>，如FastBuilder Pro运行在你需要运行游戏的设备，则可以简化为<code>/connect localhost:16384</code>
-
-### iOS 11.0-12.4
-
-1. 打开Terminal
-2. 执行 `~/fbpro`
-3. 按照显示的地址在游戏中输入<code>/connect 地址</code>，如FastBuilder Pro运行在你需要运行游戏的设备，则可以简化为<code>/connect localhost:16384</code>
-
-## 六、特别注意
+## 三、特别注意
 
 ### iOS 11.0-12.4
 
@@ -167,27 +77,7 @@ FastBuilder与其他类似工具的共同点在于，存在“客户端”与“
    -   添加Toggle Background Mode
    -   打开游戏，在游戏中展开控制中心，找到图标并单击打开，即可设定后台运行，Terminal及其他软件亦可如此操作
 
-### 通用技巧
-
-FastBuilder Pro总是发生崩溃？来回重启非常麻烦？
-1. 打开 cmd(Windows)/Termux(Android)/Terminal(iOS/macOS/Linux/Unix)
-2. 执行`npm i supervisor -g`（在macOS及iOS上可能需要执行`sudo npm i supervisor -g`才能成功，会要求输入密码，iOS需前往Cydia安装sudo）
-   - 2.1 iOS设置技巧
-   -   -  2.1.1 安装Sudo后，打开Terminal
-   -   -  2.1.2 执行`su`，会要求输入密码，默认密码`alpine`，注意，输入时是不显示你输入了多少字的！输入完毕后按下换行即可
-   -   -  2.1.3 执行`visudo`，进入设置文件
-   -   -  2.1.4 增加一行 `mobile ALL=(ALL) ALL`
-   -   -  2.1.5 按住屏幕中间，出现Ctrl Lock字样后按下x，随后按下y，按下换行
-   -   -  2.1.6 由于当前登录root账号，可以直接执行`npm i supervisor -g`。上方步骤用于将默认账户mobile设置为sudoer以便允许用户不访问root权限的情况下使用更高权限的命令，无需重复执行
-   -   -  2.1.7 执行`su mobile`，切换回mobile用户，继续下一步
-3. 执行`cd ~/pro`，进入FastBuilder Pro所在目录（iOS用户执行`cd ~/Documents/SubF`）
-4. 执行`supervisor SubF.js`，即可运行FastBuilder Pro，同时运行自重启
-5. 回到游戏中进行连接，如发生“连接已关闭”情况，可以等待自动重连或手动重连，无需手动重启FastBuilder
-6. 结束可以按下ctrl+c来终止（iOS按住Terminal中间，出现Ctrl Lock后按c）
-
-## 七、常见错误
-
-**注：出现崩溃可以直接执行**`node SubF`**来重新启动**
+## 四、常见错误
 
 ### 游戏中连接，显示无法连接到服务器？
 检查FastBuilder Pro是否正常运行，以及您输入的地址是否正确，如不处于相同设备请检查是否处在相同局域网
@@ -196,63 +86,11 @@ FastBuilder Pro总是发生崩溃？来回重启非常麻烦？
      -   华为设备问题，华为可能存在不支持/无法运行的情况，建议更换设备
 
 ### 游戏中连接，显示连接已关闭？
-查看FastBuilder Pro报错信息，如显示“Websocket is not open”，则是底层问题，可尝试执行<code>node SubF</code>重新运行FastBuilder，并在游戏中重新连接直到成功为止
+查看FastBuilder Pro报错信息，如显示“Websocket is not open”，则是底层问题，可尝试执行<code>~/fbpro</code>重新运行FastBuilder，并在游戏中重新连接直到成功为止
 
 ### 游戏中连接成功，但没有任何反应？
-这种情况通常发生在FastBuilder运行于Windows时，可以尝试在游戏中输入<code>/connect out</code>后重新连接，或回到FastBuilder按下<code>ctrl(control)+c</code>，输入<code>node SubF</code>重新运行并在游戏重新连接
-
-### 游戏中连接成功，但试图读取较大的文件时显示连接已关闭？
-通常情况下原因是内存不足，可以运行<code>node SubF --max-old-space-size=2048</code>来给FastBuilder Pro分配2G内存，单位MB，根据需要调整
-   -   如通过安卓傻瓜式安装且使用`cd ~/ && ./fbpro`命令启动，则无需另行分配内存
+这种情况通常发生在FastBuilder运行于Windows时，可以尝试在游戏中输入<code>/connect out</code>后重新连接，或回到FastBuilder按下<code>ctrl(control)+c</code>，输入<code>~/fbpro</code>重新运行并在游戏重新连接
 
 ### 游戏中连接成功，但读取并搭建文件的过程中显示连接已关闭？
 建议参考上一问题，重试，如多次在同一个进度断开连接，则代表您读取的文件存在问题，请更换。
 
-## 八、使用教程
-在查看使用教程之前,我们建议先查看FastBuilder Free的[**教程**](./tutorial.md),因为这里的部分操作也会涉及到Free版
-
-您可以连接成功后，在聊天框发送<code>help</code>来获取完整可用命令列表
-
-### 建筑生成
-大部分购买FastBuilder Pro的用户需要这些功能，建筑生成器带有nbt/schematic 生成器，允许用户从nbt和schematic文件中读取建筑到存档
-
-#### 1. nbt命令
-
-路径是nbt文件的路径
-
-`nbt -z 文件路径`
-
-#### 2. schematic命令
-
-路径是schematic文件的路径
-
-`schematic -z 文件路径`
-
-### 像素画
-像素画功能允许玩家读取图片并绘制到存档中,目前支持png格式.生成的像素画的大小为输入图片大小
-
-命令格式: 
-
-`paint -z 文件路径`
-
-## 九、卸载FastBuilder Pro
-
-### 安卓
-
-执行`rm -rf ~/fbpro ~/fastbuilderpro`
-
-### Windows/macOS/Linux/Unix
-
-删除FastBuilder Pro的解压目录即可
-
-### iOS 软件版
-
-长按图标，等待图标右上角“x”标志出现后单击
-
-### iOS
-
-执行`rm -rf ~/Documents/SubF`
-
-### iOS 傻瓜式安装
-
-前往Cydia并卸载FastBuilder即可
