@@ -1,18 +1,17 @@
 # 购买流程
 注意: 在您准备购买FastBuilderPro之前,请看完该wiki的介绍,并尝试一下免费版本的试用,再决定是否要购买!!  
-**购买前请注意: iOS平台的最新Minecraft中国版无法使用WebSocket，这意味着你不能在iOS中国版中使用FastBuilder。**  
-**购买前请注意: Windows 10 应用商店 中的 《Minecraft for Windows 10》 使用FastBuilder目前存在障碍。**
+**购买前请注意: iOS平台的最新Minecraft中国版无法使用WebSocket，这意味着你不能在iOS中国版中使用FastBuilder，但是国际版是没问题的。**  
 
 一旦下单,通常不予退款。
 请慎重考虑是否需要以及是否值得购买后再购买
 
 ## 唯一购买途径
-- 1.加群322964097
-- 2.找到群主Torrekie(1216537853)或者CAIMEO(1853884864)(时常不在),请认准QQ号以防上当受骗,有不少群员因为购买盗版而被清空手机,望各位认清正版.
-- 3.私聊Torrekie购买FastBuilderPro,目前价格是100CNY/永久
-- 4.订单确认后,我们会拉您进入审核群
-- 5.填写群公告的审核表
-- 6.审核后我们会拉您进入正式群,接着就可以下载群文件的FastBuilderPro开始愉快玩耍了!
+- 1.访问我们的[官网](https://fastbuilder.pro)，加入用户群
+- 2.找到管理员Torrekie(1216537853)或者CAIMEO(1853884864)(时常不在),请认准QQ号以防上当受骗,有不少群员因为购买盗版而被清空手机,望各位认清正版.
+- 3.私聊Torrekie购买FastBuilderPro,目前价格是120CNY/永久
+- 4.订单确认后,我们会向您提供激活码
+- 5.使用激活码在[用户中心](https://uc.fastbuilder.pro)注册账号
+- 6.注册成功后，在用户中心下载页面可以找到FastBuilder Pro安装方法
 
 ## 关于安卓版(FastBuilder Android)
 安卓版是我们推出的全新版本,以软件形式出现,安装步骤相对比通用版简单,但是目前还不稳定。
