@@ -172,15 +172,16 @@ FB服务端可以在Android, Windows, Linux, MacOS甚至iOS等平台搭建,客�
 ### 安卓 Android
 
 1. 打开Termux
-2. 执行 <code>cd ~/FastBuilder && node Main</code>，此时显示“Thor”大字即为执行成功，如报错请确保前置环境配置正常
+2. 执行 <code>cd ~/FastBuilder && npm i meowslib && node Main</code>，此时显示“Thor”大字即为执行成功，如报错请确保前置环境配置正常
 3. 按照显示的地址在游戏中输入<code>/connect 地址</code>，如FastBuilder运行在你需要运行游戏的设备，则可以简化为<code>/connect localhost:16384</code>
 
 ### Windows
 
 1. 按下<code>win+r</code>，在弹出的窗口输入<code>cmd</code>，进入cmd程序
 2. 执行 <code>cd /d 你解压后的路径</code>
-3. 执行 <code>node Main</code>，此时显示“Thor”大字即为执行成功，如报错请确保前置环境配置正常
-4. 按照显示的地址在游戏中输入<code>/connect 地址</code>，如FastBuilder运行在你需要运行游戏的设备，则可以简化为<code>/connect localhost:16384</code>
+3. 执行 <code>npm i meowslib</code>
+4. 执行 <code>node Main</code>，此时显示“Thor”大字即为执行成功，如报错请确保前置环境配置正常
+5. 按照显示的地址在游戏中输入<code>/connect 地址</code>，如FastBuilder运行在你需要运行游戏的设备，则可以简化为<code>/connect localhost:16384</code>
 
 ### macOS
 
