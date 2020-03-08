@@ -385,19 +385,6 @@ exec agent move up/down/forward/back/left/right
 
 # TO DO List
 不少功能被提出但是我们还未完成(甚至还未开始)
-## print 
-打印文字,格式如下:
-
-`print --font <fontType> --text <Text> --size <fontSize>`
-
-## dump
-从存档中导出方块为schematic,在结尾追加dump参数
-
-- -z --path 保存路径
-
-例如导出一片长方体区域:
-
-oblong --start 0 0 0 --end 10 10 10 dump -z 
 
 ## paintMap
 打印适合地图的像素画,用法与paint一致.
