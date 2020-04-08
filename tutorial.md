@@ -92,7 +92,7 @@ FB服务端可以在Android, Windows, Linux, MacOS甚至iOS等平台搭建,客�
 
 执行完成后，执行<code>cd ~/ && ./fb</code>来启动FastBuilder，如出现Thor字样则代表启动成功，不需要再查看下方的安卓安装步骤。
 
-如未成功安装，请跟随下方安卓步骤完成安装。
+**如未成功安装，请跟随下方安卓步骤完成安装。**
 
 ### iOS 11.0-12.4 傻瓜式安装
 
@@ -172,7 +172,7 @@ FB服务端可以在Android, Windows, Linux, MacOS甚至iOS等平台搭建,客�
 ### 安卓 Android
 
 1. 打开Termux
-2. 执行 <code>cd ~/FastBuilder && npm i && node Main</code>，此时显示“Thor”大字即为执行成功，如报错请确保前置环境配置正常
+2. 执行 <code>cd ~/FastBuilder && node Main</code>，此时显示“Thor”大字即为执行成功，如报错请确保前置环境配置正常
 3. 按照显示的地址在游戏中输入<code>/connect 地址</code>，如FastBuilder运行在你需要运行游戏的设备，则可以简化为<code>/connect localhost:16384</code>
 
 ### Windows
@@ -358,10 +358,10 @@ line --begin 0 28 0 --end 0 128 0 | sphere -r 5 -s hollow
 总权重(weight)并不是以100为总和,而是给出权重的总和.
 权重(weight)不能为0或小于0.
 举个栗子:
-round -r 30 -j { tnt:0,1 stone:0,1}
+round -r 30 -m tnt:0,1 stone:0,1
 创造一个半径30的圆,TNT和石头均匀分布(各占
 一半)
-round -r 30 -j { tnt:0,10 stone:0,1}
+round -r 30 -m tnt:0,10 stone:0,1
 创建一个半径30的圆,其中10/11为TNT,1/11为石头
 
 ## 3.exec命令执行
@@ -379,7 +379,6 @@ exec agent move up/down/forward/back/left/right
 
 ## 4.Paint像素画
 生成一副像素画:（该功能由于某些原因不再开放）
-
 ## 更多功能等待发掘
 
 
