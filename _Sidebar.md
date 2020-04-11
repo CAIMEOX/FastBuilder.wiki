@@ -6,5 +6,7 @@
 - Pro 版相关事项及使用教程
     - [购买](Buy)  
     - [专业版购买前须知及安装使用教程](Pro-tutorial)
+- 综合教程
+    - [如何机智使用FB](FastBuilder-Pro-Usage)
 - 杂项
     - [提问的智慧](How-to-ask)
