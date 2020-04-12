@@ -128,9 +128,15 @@ help --list <Function>
 - script_loader: 脚本加载器
 - gen: 根据数学表达式生成建筑
 - acme:加载一个以mcacblock格式存储的建筑
-
+#### 建筑生成命令
 schematic / nbt / acme / paint 使用方法相似,都只需要指定路径
-
+```
+# 基本格式
+schematic / nbt / acme / paint -p <filePath>
+# Example
+schematic -p /home/caimeo/schematic/test.schematic
+paint -p /home/caimeo/Pictures/nude/01.png
+```
 #### gen
 
 gen命令可以说是FB Pro最强大的功能之一了, 你可以使用gen生成几乎任何几何体
