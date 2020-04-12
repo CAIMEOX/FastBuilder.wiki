@@ -130,7 +130,7 @@ help --list <Function>
 - acme:加载一个以mcacblock格式存储的建筑
 #### 建筑生成命令
 schematic / nbt / acme / paint 使用方法相似,都只需要指定路径
-```
+```shell
 # 基本格式
 schematic / nbt / acme / paint -p <filePath>
 # Example
