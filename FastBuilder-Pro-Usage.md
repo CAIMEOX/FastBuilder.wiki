@@ -149,13 +149,12 @@ get -t end
 gen --exp <Expression> -t <Target>
 ```
 
-- --exp : 数学表达式,
+- --exp : 数学表达式,语法请查看[Expression Syntax](ExpressionSyntax)
 - -t : 坐标轴算法,可选参数
   - r : 使用MC默认坐标轴
   - o : 使用原点(0,0,0)位置设定为玩家位置或选区第一选择点的原始坐标，依设置而定
   - 如果不使用标签，坐标会被正常化至-1..1
 - --hollow: 若填写,将会生成空心几何体
-
 ##### 变量
 
 - x,y,z : 坐标
