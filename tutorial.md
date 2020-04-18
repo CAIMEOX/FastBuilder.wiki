@@ -206,33 +206,13 @@ FB的命令非常类似Shell命令,使用简单,如果你是Linux爱好者,那�
 
 FB的命令不同于Minecraft的"斜杠"命令,用户只需要在聊天窗口直接输入命令即可,不需要带斜杠及其他符号,这种通过发送聊天信息来执行的命令被称为ChatCommand(CCmd).
 
-得益于FB强大的命令解析器,FB的命令不像MC命令语法要求那么严格,比如我要造个半径为5,方向朝y轴的圆:
-你可以这么写:
+FB的命令遵循Linux shell命令规范,如果是Linux用户,相信你能很快上手:
 
-`round -r 5 -f y`
-
-当然这么写也可以:
-
-`-r 5 round -f y`
-
-甚至像这样:
-
-`-r 5 Useless words round -y f`
-
-也可以用全称:
-
-`round --radius 5 -facing y`
-
-当然,命令中不能有多个关键字符,这会造成冲突:
-
-`round circle -f y -r 5 `
-
-或者涉及一些关键符号:
-
-`round -r 5 | -f y `
-
-Linux用户应该明白这是什么:)
-
+```shell
+# 生成半径为5,方向朝y轴的圆,以下两条命令是等价的
+round -r 5 -f y -h 1
+round --radius 5 --facing y --height 1
+```
 # 生成器设置
 
 当你连接到FB之后,你必须先告诉生成器知道你想在哪里建筑(建筑生成位置)和建筑材料.FB默认将生成器坐标设定在玩家连接FB时所在的位置,默认方块为空气.
@@ -242,7 +222,10 @@ Linux用户应该明白这是什么:)
 
 手动设置默认值:
 
-`set -p x y z -b tileName`
+```shell
+set --position x y z --block tileName
+set -P x y z -b tileName
+```
 
 set命令不仅仅可以设置坐标默认值,其他的参数也可以设置,像radius和data
 
@@ -272,11 +255,10 @@ FB带有很多几何建筑命令,像圆,圈,球,线,椭圆等.
   高度默认值为1,可以不写.更改高度可以实现圆柱.
 
 ## 球
-(Sphere)球体也是比较常见的几何体.和圆一样,也需要半径,不同的是,球多了-s(shape)参数:
+(Sphere)球体也是比较常见的几何体.和圆一样,也需要半径,不同的是,球有内半径,将决定球的厚度,如果不写内半径,将生成空心球
 
-- -s --shape 可选值有solid(实心)/hollow(空心)
   格式:
-  sphere -r 半径 -s 形状
+  sphere -r 半径 内半径
 
 ## 椭圆
 (Ellipse)椭圆有4个参数:
@@ -307,29 +289,34 @@ FB带有很多几何建筑命令,像圆,圈,球,线,椭圆等.
 # 使用不同的生成器
 
 FB有很多不同的生成器,默认为setblock(方块构建器)
-使用方法是在命令结尾加上$生成器
+使用方法是在命令开头加上生成器的名称
 比如:
 
 ```
-round -r 5 -f y clone -bp 10 10 10 -ep 50 60 80 -m filtered -om move -b iron_block
-sphere -r 10 -s solid summon -e ender_crystal
+round clone -r 5 -f y --begin 10 10 10 --end 50 60 80 -m filtered -M move -B iron_block
+sphere summon -r 10 -s solid -e ender_crystal
 ```
 
 此外还有:
 
 - clone: 方块复制器
 - summon: 实体生成器
+- fill / setblock : 建筑生成器,不同的地方在于,fill可以用多个方块处理方式,工作机制与Minecraft相同
 
 ## setblock:
    - -b --block 方块
-   -   -d --data 特殊值
-   -   -m --method 处理方式
+   - -d --data 特殊值
+   - -m --method 处理方式
+## fill
+   - -M --method2 原方块处理方式
+   - -B --block2 处理方式所需的第二个方块
+   - -D --data2 第二个方块的特殊值
 ## clone:
-   - -bp --begin 起始坐标
-   - -ep --end 结束坐标
+   - --begin 起始坐标
+   - --end 结束坐标
    -   -m --method 处理方式
-   -   -m2 --method2 原方块处理方式
-   -   -b 如果处理方式为filtered时使用
+   -   -M --method2 原方块处理方式
+   -   -B 如果处理方式为filtered时使用
 ## summon:
    - -e --entity 实体
 
@@ -344,32 +331,39 @@ sphere -r 10 -s solid summon -e ender_crystal
 
 pipe可以将标准输出作为标准输入:
 举个栗子:
-line --begin 0 28 0 --end 0 128 0 | sphere -r 5 -s hollow
+```shell
+line --begin 0 28 0 --end 0 128 0 | sphere -r 5 4
+```
 (用'|'分开)
 即先建造一条线,然后再在这条线的每一个点创建一个球.在这里,line创建的每一个坐标都被作为sphere的生成器坐标,这会生成一根很长很粗的"棍子".
-(图片待定)
-管道可以无限叠加,但是计算时间也会增长.
+另一个例子:
+```shell
+round -r 10 -f y -h 1 | line from begin --end 0 0 0
+```
+生成一个圆，将圆的坐标作为线的起点，使用from关键字
+
+**管道可以无限叠加,但是计算时间也会增长.**
 
 ## 2.概率表
 
-几乎每种建筑算法都可以使用概率表,它也可以和管道配合,但必须写在最后面.
+几乎每种建筑算法都可以使用概率表,它也可以和管道配合,它会自动过滤空气，且不会计入下一次计算
 格式:
--j { block1:data1,weight1 block2:data2,weight2 ... blockn:datan,weightn }
-总权重(weight)并不是以100为总和,而是给出权重的总和.
-权重(weight)不能为0或小于0.
+```shell
+-X block1:data1,weight1 block2:data2,weight2 ... blockn:datan,weightn
+```
+- 总权重(weight)并不是以100为总和,而是给出权重的总和.
+- 权重(weight)不能为0或小于0.
 举个栗子:
-round -r 30 -m tnt:0,1 stone:0,1
+round -r 30 -X tnt:0,1 stone:0,1
 创造一个半径30的圆,TNT和石头均匀分布(各占
 一半)
-round -r 30 -m tnt:0,10 stone:0,1
+round -r 30 -X tnt:0,10 stone:0,1
 创建一个半径30的圆,其中10/11为TNT,1/11为石头
 
 ## 3.exec命令执行
-
-不直接执行命令用什么exec!
 exec可以执行"隐藏命令",在正常情况下,操作员没有的命令.(只能由Websocket执行)
 我们在我的世界中文Wiki中,添加了一批可以使用的隐藏命令
-比如/agent命令和/closewebsocket
+比如/agent命令(用于生成和控制agent)和/closewebsocket(关闭websocket连接)
 可以用FB代替玩家执行命令,比如创建Agent:
 exec agent create
 让agent移动:
@@ -377,10 +371,11 @@ exec agent move up/down/forward/back/left/right
 关于agent的更多命令可查看wiki.
 
 
-## 4.Paint像素画
-生成一副像素画:（该功能由于某些原因不再开放）
-## 更多功能等待发掘
-
+## 4.Paint像素画(Pro)
+```shell
+paint -p <path>
+```
+**暂时仅支持png格式的图片**
 
 # TO DO List
 不少功能被提出但是我们还未完成(甚至还未开始)
