@@ -23,8 +23,10 @@ Schematic下载/购买网站
 - [Mordritch's Javascript Redstone Simulator](https://mordritch.com/mc_rss/)
 - [Spritecraft](http://diamondpants.com/spritecraft/)
 
-## Mcacblock获取途径:
+## Mcacblock获取途径(推荐):
 mcacblock是无维自主研发的建筑格式，可以用ACME导出建筑，仅支持Minecraft中国版手游，可以在资源中心搜索下载，可以用ACME来导出mcacblock.
+
+如果没有电脑能够导出schematic，非常推荐使用ACME导出．
 
 ## Nbt 获取途径
 nbt是非常糟糕的建筑文件，不推荐使用，也没有平台提供．
