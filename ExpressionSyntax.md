@@ -1,72 +1,72 @@
-# Expression Syntax
+# 表达式元素
 
-The Fast Builder expression parser is supposed to work like JavaScript and related languages.
+FastBuilder的表达式解析器可以像JavaScript或者其他有关语言一样工作。
 
-## Operators
+## 运算符
 
-The expression parser uses [JavaScript’s precedence rules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Operator_Precedence).
+参考[JavaScript’s precedence rules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Operator_Precedence).
 
 ### Binary infix
 
 These operators are put between their two operands.
 
-#### Arithmetic
+#### 算术运算符
 
-|  Op  | Name           |
+|  运算符  | 名称         |
 | :--: | -------------- |
-|  +   | Addition       |
-|  -   | Subtraction    |
-|  *   | Multiplication |
-|  /   | Division       |
-|  %   | Modulo         |
-|  ^   | Power          |
+|  +   | 加法运算        |
+|  -   | 减法运算        |
+|  *   | 乘法运算        |
+|  /   | 除法运算        |
+|  %   | 求余运算        |
+|  ^   | 乘幂运算        |
 
-#### Bitwise
+#### 位运算符
 
 These operators interpret their operands as 32 bit integers and operate on their bits.
 
-| Op   | Name        |
+| 运算符   | 名称        |
 | ---- | ----------- |
-| <<   | Left-Shift  |
-| >>   | Right-Shift |
+| <<   | 算数左移  |
+| >>   | 算数右移  |
 
-#### Logical
+#### 逻辑运算符
 
 These operators interpret everything greater than zero as true and everything else as false.
 They return 1 for true and 0 for false.
 
-| Op   | Name        |
+| 运算符   | 名称        |
 | ---- | ----------- |
-| &&   | Logical and |
-| \|\| | Logical or  |
+| &&   | 逻辑合取 |
+| \|\| | 逻辑析取 |
 
-#### Comparison
+#### 关系运算符
 
 These operators compare their operands and return 1 for true and 0 for false.
 
-| Op   | Name             |
+| 运算符   | 名称             |
 | ---- | ---------------- |
-| <    | less than        |
-| >    | greater than     |
-| <=   | less or equal    |
-| >=   | greater or equal |
-| ==   | equal            |
-| !=   | not equal        |
+| <    | 小于        |
+| >    | 大于     |
+| <=   | 小于等于    |
+| >=   | 大于等于 |
+| ==   | 等于            |
+| !=   | 不等于        |
 
-#### Assignment
+#### 赋值运算符
 
 These operators require a variable on the left side.
 Using the simple assignment operator (``=``) to assign to a non-existant variable creates a temporary variable.
 
-| Op   | Name                      |
+| 运算符   | 名称                      |
 | ---- | ------------------------- |
-| =    | simple assignment         |
-| +=   | addition+assignment       |
-| -=   | subtraction+assignment    |
-| *=   | multiplication+assignment |
-| /=   | division+assignment       |
-| %=   | modulo+assignment         |
-| ^=   | power+assignment          |
+| =    | 赋值         |
+| +=   | 加赋值       |
+| -=   | 减赋值    |
+| *=   | 乘赋值 |
+| /=   | 除赋值       |
+| %=   | 求余赋值         |
+| ^=   | 求幂赋值          |
 
 ### Prefix
 
