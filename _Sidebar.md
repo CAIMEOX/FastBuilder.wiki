@@ -1,6 +1,8 @@
 ##### 目录
 - Troubleshooting
     - [Frequently Asked Questions](Frequently-Asked-Questions)
+- Reborn版教程
+    - [Reborn版教程](reborn-help)
 - 免费版教程
     - [教程及WebSocket](tutorial)
 - Pro 版相关事项及使用教程
